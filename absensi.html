@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Absensi Sekolah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="img/LOGO MI Tengger.jpg" alt="logo" class="brand-img">
+        <div class="brand-title">Absensi Sekolah</div>
+      </div>
+
+      <div class="sidebar-section">
+        <h4>Kelas</h4>
+        <div class="class-list" id="class-list">
+          <!-- buttons inserted by JS -->
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="main-header">
+        <div>
+          <h2 id="page-title">Ambil Absensi</h2>
+          <p class="muted">Klik dropdown pada kolom status untuk memilih (Hadir / Izin / Sakit / Alfa)</p>
+        </div>
+
+        <div class="header-actions">
+          <input id="search" placeholder="Cari nama / NIS" class="input-search" />
+          <button id="mark-all" class="btn primary">Mark All Hadir</button>
+        </div>
+      </header>
+
+      <section class="card">
+        <table class="attendance-table">
+          <thead>
+            <tr>
+              <th style="width:48px">No.</th>
+              <th>Nama</th>
+              <th>NIS</th>
+              <th>Kelas</th>
+              <th style="width:150px">Status</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-students">
+            <!-- rows from JS -->
+          </tbody>
+        </table>
+
+        <div class="card-actions">
+          <div></div>
+          <div class="action-right">
+            <button class="btn">Simpan Draft</button>
+            <button class="btn primary">Simpan & Kirim</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
